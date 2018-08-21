@@ -4,6 +4,10 @@
 - [1.0 Objective](#10-objective)
 - [2.0 README Specifications](#20-readme-specifications)
   - [2.1 When to Write a README](#21-when-to-write-a-readme)
+    - [2.2.1 Description and Table of Contents](#221-description-and-table-of-contents)
+    - [2.2.2 Installation/Setup](#222-installationsetup)
+    - [2.2.3 Running/Usage](#223-runningusage)
+    - [2.2.4 Additional Sections](#224-additional-sections)
   - [2.2 Sections](#22-sections)
   - [2.3 Function Documentation](#23-function-documentation)
   - [2.4 Class Documentation](#24-class-documentation)
@@ -28,13 +32,13 @@ Generally speaking, a README should be included in any project that is going to 
 
 ### 2.2 Sections
 
-Written documentation should include 3 sections:
+README documentation should include 3 sections:
 
 1. The description and table of contents.
 2. How to install/setup the code.
 3. How to run/use the code.
 
-And optional sections that provide further detail into how the specific pieces of code work. These sections should be logically grouped, i.e. functions belonging to the same module/file should be under one section.
+Optional sections that provide further detail into how the specific pieces of code work can also be included. These sections should be logically grouped (i.e. functions belonging to the same module/file should be under one section).
 
 #### 2.2.1 Description and Table of Contents
 
