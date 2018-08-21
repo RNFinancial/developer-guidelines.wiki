@@ -24,6 +24,8 @@ As the codebase grows, so too does the need for well-written and consistent docu
 
 The README should be organized into sections with short but descriptive headers that make it easy to navigate.
 
+[A skeleton for READMEs is provided in the repository for this wiki.](https://github.com/RNFinancial/developer-guidelines/blob/master/readme-skeleton.md)
+
 ### 2.1 When to Write a README
 
 Generally speaking, a README should be included in any project that is going to be pushed to Git. **At minimum**, it should include the project name and a short description of what the project aims to do.
