@@ -98,7 +98,12 @@ Usage:
 ```python
 import pizza
 
-ordered = pizza.order_pizza('130 Adelaide St W.', 10, ['cheese', 'pepperoni', 'onions', 'olives', 'olives'])
+ordered = pizza.order_pizza(
+  address='130 Adelaide St W.',
+  size=10,
+  toppings=['cheese', 'pepperoni', 'onions', 'olives', 'olives']
+)
+
 print(ordered)
 ```
 
@@ -147,7 +152,9 @@ Usage:
 import pizza
 
 p = pizza.pizza(r=12, crust='thin')
-p.add_topping('cheese', 'pepperoni', 'onions', 'olives', 'olives') # Add extra olives.
+
+# Add extra olives.
+p.add_topping('cheese', 'pepperoni', 'onions', 'olives', 'olives')
 p.bake(15)
 p.deliver('130 Adelaide St W.')
 ```
