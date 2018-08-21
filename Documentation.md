@@ -93,6 +93,15 @@ A small library that manages pizza orders.
 |:---------|:-----------|:-------|:------------|
 | `order_pizza` | `address` - `str` with user's address. <br/><br/> `size` - `str` with pizza size. <br/><br/> `toppings` - `list` of toppings. <br/><br/> `crust` - `str` with crust type. Defaults to `thin`. | `bool` if pizza was successfully ordered. | Takes the users order and address and orders a pizza. |
 
+Usage:
+
+```python
+import pizza
+
+ordered = pizza.order_pizza('130 Adelaide St W.', 10, ['cheese', 'pepperoni', 'onions', 'olives', 'olives'])
+print(ordered)
+```
+
 ### 2.4 Class Documentation
 
 For classes, each class should be under a bolded heading with the class name, followed by a short description of what the class is. Then, under the same heading, there should be 2 tables with information on the classes properties and methods.
@@ -111,7 +120,7 @@ Code snippets with example class instantiation and usage are helpful but not req
 
 **Pizza Class**
 
-Class that bakes and delivers a pizza.
+Class `pizza` that bakes and delivers a pizza.
 
 Properties:
 
@@ -127,8 +136,21 @@ Methods:
 
 | Method | Parameters | Return | Description |
 |:-------|:-----------|:-------|:------------|
+| `__init__` | `r` - `int` with pizza size. <br/><br/> `crust` - `str` with pizza size. <br/><br/> |  | Creates a new pizza. |
+| `add_topping` | `*args` - `str` with new topping to add. | `list` of current toppings. | Adds a topping to the pizza. |
 | `bake` | `time` - `int` with the duration to bake. |  | Sets the Pizza's `baked` property` `true.` |
 | `deliver` | `address` - `str` with the address to deliver to. | `float` with cash received. | Delivers the pizza to the specified address if it has been baked. |
+
+Usage:
+
+```python
+import pizza
+
+p = pizza.pizza(r=12, crust='thin')
+p.add_topping('cheese', 'pepperoni', 'onions', 'olives', 'olives') # Add extra olives.
+p.bake(15)
+p.deliver('130 Adelaide St W.')
+```
 
 ### 2.5 Database Documentation
 
@@ -152,3 +174,15 @@ The `pizza` database uses MongoDB to store the different types of pizzas and the
 | `name` | `str` | ✓ | Name for the pizza. |
 | `sku`  | `int` |   | Internal SKU for the pizza type. |
 | `toppings` | `array` |  | List of toppings for making the pizza. |
+
+Example Query:
+
+```python
+from pymongo import MongoClient
+
+client = MongoClient()
+pizza = client['pizza']['toppings'].find_one({'name': 'Hawaiian'})
+
+for topping in pizza['toppings']:
+  print(topping)
+```
